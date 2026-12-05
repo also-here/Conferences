@@ -11,22 +11,23 @@ Currently(ish) active CfP events :star: STARRED :star:.
 
 |Name|Con Date|Location|CFP Window|Travel|Note|
 |------|------|------|------|------|------|
-|:star:[ChiBRRCon](https://chibrrcon.com/):star:|4 Feb, 2027|Chicago, IL|Open now - ?|No|UIC Dorin Forum. CFP via [Sched](https://cfp.sched.com/speaker/9v6Ejb3zhQ/event)|
-|:star:[CypherCon](https://cyphercon.com/):star:|24-25 Mar, 2027|Milwaukee WI|25 Apr, 2026 - 9 Jan, 2027|No|CypherCon 10, Baird Center. CFP via [Sessionize](https://sessionize.com/CypherCon2027/)|
-|[BsidesMKE](https://www.bsidesmke.org)|26 Mar, 2027|Milwaukee WI|?-?|No|Day after CypherCon ("InfoSec Spring Break")|
+|:star:[ChiBRRCon](https://chibrrcon.com/):star:|4 Feb, 2027|Chicago, IL|27 Sep, 2026 - ?|No|UIC Dorin Forum. CFP via [Sched](https://cfp.sched.com/speaker/9v6Ejb3zhQ/event)|
+|[DISTRICTCON](https://www.districtcon.org/)|6-7 Feb, 2027|Washington, D.C.|22 Aug - 30 Oct, 2026|No|Road trip|
+|:star:[CypherCon](https://cyphercon.com/):star:|24-25 Mar, 2027|Milwaukee, WI|25 Apr, 2026 - 9 Jan, 2027|No|CypherCon 10, Baird Center. CFP via [Sessionize](https://sessionize.com/CypherCon2027/)|
+|:star:[BsidesMKE](https://www.bsidesmke.org):star:|26 Mar, 2027|Milwaukee, WI|Sep, 2026 - ?|No|Day after CypherCon ("InfoSec Spring Break"). Contact form on bottom of page|
 |[DakotaCon](https://dakotacon.org/)|27-29 Mar, 2026|Madison, SD|Nov?-|Yes?|Affiliated /w university? Might cover travel|
 |[SecretCon](https://www.secretcon.com)|6-7 May, 2027|St Paul, MN|?-?|No?|CFP not open yet|
-|[OzCon](https://theozcon.com/)|17 May, 2027|Overland Park, KS|? - Jan 31, 2026|Yes|Kansas Hacking & InfoSec Conference. Old ShowMeCon showrunner; pays travel|
+|[TheOZCon](https://theozcon.com/)|17 May, 2027|Kansas City, KS|? - Jan 31, 2026|?|Road trip. Old ShowMeCon showrunner|
 |:star:[THOTCON](https://www.thotcon.org):star:|11-12 Jun, 2027|Chicago, IL|5 Nov, 2026 - 1 Feb, 2027|No|Every other year|
-|[Bsides312](https://bsides312.org/)|Jun, 2027|Chicago, IL|27 Nov, 2025 - 28 Feb, 2026|No|Day after THOTCON, venue TBD|
+|[Bsides312](https://bsides312.org/)|13 Jun, 2027|Chicago, IL|Nov, 2026 - ?|No|Day after THOTCON, venue TBD|
 |[BsidesDSM](https://bsidesdsm.org/)|13 Jun, 2026|Des Moines, IA|1 Mar - 30 Apr, 2026|No||
 |:star:[WISCON](https://wiscon.io/):star:|17 Jun, 2027|Madison, WI|1 Nov, 2026 - 31 Jan, 2027|No||
 |[BlueTeamCon](https://blueteamcon.com/)|12-13 Sep, 2026|Chicago, IL|9 Mar - 20 Apr, 2026|No||
 |[GRRCon](https://grrcon.com/)|16-17 Sep, 2027|Grand Rapids, MI|1 Feb, 2027 - ?|No||
 |[CornCon](https://corncon.net)|24-25 Sep, 2027|Davenport, IA|6 Mar - 30 Jun, 2026|No||
-|[Hackers Halted](https://hackerhalted.com/)|14-15 Oct, 2027|Atlanta, GA|- Apr 30, 2026|No|EC2|
-|[BsidesPeoria](https://bsidespeoria.com/)|23 Oct, 2027|Peroia, IL|2 Jun - 31 Aug, 2026|No||
-|[BsidesChicago](https://bsideschicago.org/)|2027|Chicago, IL| ?-?|No||
+|[Hackers Halted](https://hackerhalted.com/)|14-15 Oct, 2027|Atlanta, GA|- Apr ?|No|EC2 - Road trip|
+|[OzSec](https://ozsecurity.org/)|23 Oct, 2026|Wichita, KS| - 10 Oct, 2026|No*|Maybe room comp. Road trip|
+|[BsidesPeoria](https://bsidespeoria.com/)|23 Oct, 2027|Peroia, IL|Jun - Aug|No||
 
 
 ### Travel assitance available (probably. double check yourself.)
@@ -37,7 +38,6 @@ Currently(ish) active CfP events :star: STARRED :star:.
 |[Insomni'hack](https://insomnihack.ch/)|1-5 Feb, 2027|Lausanne, Switzerland|1 Jun - 23 Aug, 2026|Yes||
 |[NDC {Security}](https://ndcsecurity.com)|15-18 Feb, 2027|Oslo, Norway|- 18 Oct, 2026|Yes|Severity focused Norwegian Developers Conference, .NET and Agile Devs|
 |:star:[HackCon](https://www.hackcon.org/):star:|17-18 Feb, 2027|Oslo, Norway|- 15 Dec, 2026|Yes||
-|[RuhrSec](https://www.ruhrsec.de)|20-21 Feb, 2025|Bochum, Germany|29 Aug -10 Nov, 2024|Yes|Site Cert Issues? Might be dead|
 |[Nullcon Goa](https://nullcon.net)|27-28 Feb, 2027|Goa, India|?-?|Yes|Travel reimbursement for New Research. Trainings 24-26 Feb|
 |[Black Hat Asia](https://www.blackhat.com/asia/)|28 Feb - 3 Mar, 2027|Singapore|4 Sep - 20 Oct, 2026|Yes||
 |:star:[RootedCon](https://cfp.rootedcon.com/):star:|4-6 Mar, 2027|Var. Spain/Portugal/Mexico/Panama|15 Oct - 28 Dec, 2026|Yes?|Multiple events. Dates are for Madrid|
@@ -47,41 +47,43 @@ Currently(ish) active CfP events :star: STARRED :star:.
 |[SO-CON](https://specterops.io/company/events/so-con-2027/)|26-27 Apr, 2027|Arlington, VA|14 Oct - 13 Nov, 2026|Yes|SpecterOps conference. Covers travel. CFP via [Sessionize](https://sessionize.com/so-con-2027)|
 |[BSides Luxembourg](https://bsides.lu/)|5-7 May, 2026|Belval, Luxembourg|28 Jan - 28 Feb, 2026|Yes||
 |:star:[Ekoparty Miami](https://ekoparty.org/miami/):star:|May, 2027|Fort Lauderdale, FL|Open now - ?|Yes|Broward County Convention Center, w/ HackMiami. 2026: up to $2,000 flights + 3 nights|
-|:star:[NorthSec](https://nsec.io/):star:|10-16 May, 2027|Montreal, Canada|Now - 1 Mar, 2027|Yes*|Two CFP rounds: 1 Feb & 1 Mar. Prefer employer cover travel costs. Limited budget for travel & accommodations.|
+|:star:[NorthSec](https://nsec.io/):star:|13-14 May, 2027|Montreal, Canada|Nov, 2026 - 1 Mar, 2027|Yes*|Two CFP rounds: 1 Feb & 1 Mar. Prefer employer cover travel costs. Limited budget for travel & accommodations.|
 |[Hardwear.io US](https://www.hardwear.io)|17-21 May, 2027|Santa Clara, CA|?-?|Yes|$250 stateside. Prefer employer cover travel costs.|
-|:star:[OffensiveCon](https://www.offensivecon.org):star:|21-22 May, 2027|Berlin, Germany|Now - 1 Mar, 2027|Yes|Airfare up to EUR 2,500, 3 nights, EUR 1,000 honorarium for exclusive content|
+|:star:[OffensiveCon](https://www.offensivecon.org):star:|21-22 May, 2027|Berlin, Germany|Nov, 2026 - 1 Mar, 2027|Yes|Airfare up to EUR 2,500, 3 nights, EUR 1,000 honorarium for exclusive content|
 |[BSides Pristina](https://bsidesprishtina.org/)|22-23 May, 2026|Pristina, Kosovo|3 Feb - 17 Mar, 2026|Yes|bsides, limited travel|
 |[CONFidence](https://confidence-conference.org)|24-25 May, 2027|Krakow, Poland|Dec - 15 Mar, 2026|Yes*|travel expense limited|
-|:star:[TyphoonCon](https://typhooncon.com/):star:|27-28 May, 2027|Seoul, Korea|Now - 1 Mar, 2027|Yes|Security research focused. Up to $1,500 airfare + 3 nights. [CFP](https://typhooncon.com/call-for-papers-2027/)|
+|:star:[TyphoonCon](https://typhooncon.com/):star:|27-28 May, 2027|Seoul, Korea|Oct, 2026 - 1 Mar, 2027|Yes|Security research focused. Up to $1,500 airfare + 3 nights. [CFP](https://typhooncon.com/call-for-papers-2027/)|
 |[SecurityFest](https://securityfest.com/)|27-28 May, 2027|Gothenburg, Sweden|Sep-Mar|Yes||
 |[BSides Vilnius](https://bsidesvilnius.lt/)|3-4 Jun, 2026|Vilnius, Lithuania|Feb - 21 Mar, 2026|Yes|Limited Travel| 
 |[x33fcon](https://www.x33fcon.com)|17-18 Jun, 2027|Gydnia, Poland| Nov, 2025 - 2 Feb, 2026|Yes||
 |[Area41](https://area41.io/)|18-19 Jun, 2026|Zurich Switzerland|1 Mar - 12 Apr, 2026|Yes|Every other year (next 2028). Short CFP window|
-|[REcon](https://recon.cx)|18-20 Jun, 2027|Montreal, Canada|Nov, 2025 - 11 Apr, 2026 |Yes*|Prefer employer cover travel costs. Also, this is some advanced shit.|
-|:star:[TROOPERS](https://troopers.de):star:|21-25 Jun, 2027|Heidelberg, Germany|? - 31 Mar, 2027|Yes|Trainings 21-22, conference 23-25. 1st speaker: up to $1,800 intl travel + 4 nights|
+|[REcon](https://recon.cx)|18-20 Jun, 2027|Montreal, Canada|Nov-Apr|Yes*|Prefer employer cover travel costs. Also, this is some advanced shit.|
+|:star:[TROOPERS](https://troopers.de):star:|23-25 Jun, 2027|Heidelberg, Germany|Nov, 2026 - 31 Mar, 2027|Yes|Trainings 21-22 Jun. 1st speaker: up to $1,800 intl travel + 4 nights|
 |[BlueHat IL](https://www.microsoftrnd.co.il/bluehatil/conference/CFP)|23-24 Jun, 2026|Tel Aviv, Israel|? - 7 Jan, 2026|Yes|Microsoft. Main Hall: up to $2,000 airfare + 3 nights|
 |[leHACK](https://lehack.org/)|26-28 Jun, 2026|Paris, France|26 Jan - 12 Apr, 2026|Yes|may cover part or all|
-|[Black Hat USA](https://www.blackhat.com/)|31 Jul - 5 Aug, 2027|Las Vegas, NV|27 Jan - 20 Mar, 2026|Yes|Briefings: up to $1,500 intl airfare, 3 nights, $1,000 honorarium|
-|[DEF CON](https://www.defcon.org/)|5-8 Aug, 2027|Las Vegas, NV| Feb - 1 May, 2026|$300 honorarium + 4 nights hotel||
+|[Black Hat USA](https://www.blackhat.com/)|4-5 Aug, 2027|Las Vegas, NV|27 Jan - 20 Mar, 2026|Yes|Briefings: up to $1,500 intl airfare, 3 nights, $1,000 honorarium|
+|[DEF CON](https://www.defcon.org/)|5-8 Aug, 2027|Las Vegas, NV| Feb - 1 May, 2026|Yes*|$300 honorarium + 4 nights hotel|
 |[HITCON](https://hitcon.org)|21-22 Aug, 2026|Taiwan|Apr - 3 May, 2026|No*|$400 Speaker fee + Hotel, Lunch|
 |[SEC-T](https://www.sec-t.org/)|10-11 Sep, 2026|Stockholm, Sweden|Feb - 26 Jul, 2026|Yes||
 |[Off-By-One](https://offbyone.sg/)|14-15 Sep, 2026|Singapore|?-?|Yes|2025: flight up to SGD 2,500 + 3 nights|
 |[44CON](https://44con.com/)|17-18 Sep, 2026|London, England|Mar - 31 May, 2026|Yes||
 |[BruCON](https://www.brucon.org)|24-25 Sep, 2026|Brussels, Belgium | 1-30 Apr|Yes?|Short CfP! Previous years mentioned travel help|
-|[CanSecWest](https://www.secwest.net/)|30 Sep - 1 Oct 2026 |Vancouver, Canada| Apr - TBA |Yes||
+|[CanSecWest](https://www.secwest.net/)|30 Sep - 1 Oct 2026 |Vancouver, Canada| Apr - TBA |Yes|Also has [re]aligned online only extension|
 |[8.8](https://easychair.org/cfp/8dot8Tr3C3)|1 Oct, 2026|Santiago, Chile|? - Aug|Yes|Travel + lodging covered (per 2022-23 CFPs). Spanish-language con|
 |[Ekoparty](https://ekoparty.org/)|7-9 Oct, 2026|Buenos Aires, Argentina|?-?|Yes|2026: up to $2,000 flights + hotel|
 |[No Hat](https://www.nohat.it/)|10 Oct, 2026|Bergamo, Italy|1 Jun - 15 Jul, 2026|Yes||
 |[SINCON](https://www.infosec-city.com/)|15 - 16 Oct, 2026|Singapore|12 Dec, 2024 - 25 Feb, 2025|Yes|tentative dates|
 |[Hexacon](https://www.hexacon.fr/)|16-17 Oct, 2026|Paris, France|Spring - 1 Aug, 2026|Yes|Offensive focus. Hotel + travel up to EUR 2,000, max 2 speakers|
-|[hack.lu](https://hack.lu)|20-23 Oct, 2026|Luxembourg, Luxembourg|Mar - 31 May, 2026|Yes*|300 EUR for travel, room covered|    
+|[hack.lu](https://hack.lu)|20-23 Oct, 2026|Luxembourg, Luxembourg|Mar - 31 May, 2026|Yes*|300 EUR for travel, room covered|
 |[HackFest](https://hackfest.ca)|21-23 Oct, 2027|Quebec City, Canada|1 May - 31 Aug, 2025|Yes|English or French|
 |[Hacktivity](https://hacktivity.com/)|22 Oct, 2027|Budapest, Hungary|Feb -30 Apr, 2026|Yes|Limit travel 150 EUR+1 night*  of hotel|
 |[SecTor](https://www.blackhat.com/sector/)|26-28 Oct, 2027|Toronto, Canada|1 Apr - 26 May, 2026|Yes|Joined BlackHat a few years ago|
+|[OffensiveCon Tokyo](https://www.offensivecon.jp/)|27-28 Oct, 2026|Tokyo, Japan| - 1 Sep, 2026|Yes||
 |[BlackAlps](https://www.blackalps.ch)|4-5 Nov, 2027|Yverdon-les-Bains Switzerland|?-30 Jun, 2026|Yes*||
 |[Nullcon Berlin](https://nullcon.net)|5-6 Nov, 2026|Berlin, Germany|30 Apr - 10 Jul, 2026|Yes|Travel reimbursement for New Research|
 |[NullByte](https://nullbyte-con.org)|6 Nov, 2027|Salvador, Brazil|-10 Aug, 2026|Yes?|https://www.papercall.io/nullbyte2026|
 |[UYBHYS](https://www.unlockyourbrain.bzh)|6-7 Nov, 2026|Brest, France|May - 6 Jul, 2026|Yes|Unlock Your Brain, Harden Your System. Transport, up to 3 nights hotel, and meals covered|
+|[POC](https://powerofcommunity.net/)|12-13 Nov, 2026|Seoul, South Korea| - 30 Sep, 2026|Yes|Reseach focused, original material only|
 |[DefCamp](https://def.camp/)|19-20 Nov, 2026|Bucharest, Romania|Jun - 15 Oct, 2026|Yes||
 |[Hardwear.io NL](https://hardwear.io)|19-20 Nov, 2026|Amsterdam, Netherlands|30 Apr - 20 Jul, 2026|Yes|Hardware focused, prefer employer cover travel costs. Venue moved from The Hague to Amsterdam|
 |[DeepSEC](https://deepsec.net)|19-20 Nov, 2026|Vienna, Austria|-31 Jul, 2026|Yes|Travel EUR 800|
@@ -98,6 +100,8 @@ Currently(ish) active CfP events :star: STARRED :star:.
 |[ShmooCon](https://www.shmoocon.org)|10-12 Jan, 2025|Washington D.C.|24 Nov, 2024|No|The last one!|
 |[BSides Bern](https://bern.bsides.ch)|1 Oct, 2024|Bern, Switzerland|-14 Jul, 2024|Yes|No updates, might be done.|
 |[ShowMeCon](https://showmecon.com)|9-10 Jun, 2025|St. Louis, MO|1 Dec, 2024 - 31 Jan, 2025|Yes|Organizers confirmed it permanently ended|
+|[BsidesChicago](https://bsideschicago.org/)|2027|Chicago, IL| ?-?|No|Page is Parked|
+|[RuhrSec](https://www.ruhrsec.de)|20-21 Feb, 2025|Bochum, Germany|29 Aug -10 Nov, 2024|Yes|Site Cert Issues? Might be dead|
 |[NDC {Security Manchester}](https://ndcsecurity.co.uk/)|1-4 Dec, 2025|Manchester, England|Jun - 3 Aug, 2025|Yes|Norwegian Developers Conference, .NET and Agile Dev Focus. Site now redirects to NDC Manchester, no editions since 2025|
 |[RomHack](https://romhack.io)|2 - 4 Oct, 2026|Rome, Italy|Mar - ? May, 2026|No|Cyber Saiyan board announced indefinite suspension of the conference|
 
