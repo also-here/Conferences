@@ -42,30 +42,38 @@ Currently(ish) active CfP events :star: STARRED :star:.
 |[Black Hat Asia](https://www.blackhat.com/asia/)|28 Feb - 3 Mar, 2027|Singapore|4 Sep - 20 Oct, 2026|Yes||
 |:star:[RootedCon](https://cfp.rootedcon.com/):star:|4-6 Mar, 2027|Var. Spain/Portugal/Mexico/Panama|15 Oct - 28 Dec, 2026|Yes?|Multiple events. Dates are for Madrid|
 |[m0leCon](https://m0lecon.it/)|Spring, 2027|Turin, Italy|20 Nov, 2024 - 31 Jan, 2026|Yes||
+|[t2 infosec](https://t2.fi/)|Spring (annual)|Helsinki, Finland|~Jan|Yes|Travel + hotel for one speaker (per 2024 CFP). Small, ~100 seats|
+|[HITB SecConf](https://cfp.hackinthebox.org/)|TBD|Amsterdam, Netherlands / Phuket, Thailand|?-?|Yes|Hack In The Box. Up to $1,500 travel, 3 nights, $1,000 honorarium per slot (per GSEC CFP)|
 |[SO-CON](https://specterops.io/company/events/so-con-2027/)|26-27 Apr, 2027|Arlington, VA|14 Oct - 13 Nov, 2026|Yes|SpecterOps conference. Covers travel. CFP via [Sessionize](https://sessionize.com/so-con-2027)|
 |[BSides Luxembourg](https://bsides.lu/)|5-7 May, 2026|Belval, Luxembourg|28 Jan - 28 Feb, 2026|Yes||
+|:star:[Ekoparty Miami](https://ekoparty.org/miami/):star:|May, 2027|Fort Lauderdale, FL|Open now - ?|Yes|Broward County Convention Center, w/ HackMiami. 2026: up to $2,000 flights + 3 nights|
 |:star:[NorthSec](https://nsec.io/):star:|10-16 May, 2027|Montreal, Canada|Now - 1 Mar, 2027|Yes*|Two CFP rounds: 1 Feb & 1 Mar. Prefer employer cover travel costs. Limited budget for travel & accommodations.|
 |[Hardwear.io US](https://www.hardwear.io)|17-21 May, 2027|Santa Clara, CA|?-?|Yes|$250 stateside. Prefer employer cover travel costs.|
-|:star:[OffensiveCon](https://www.offensivecon.org):star:|21-22 May, 2027|Berlin, Germany|Now - 1 Mar, 2027|Yes||
+|:star:[OffensiveCon](https://www.offensivecon.org):star:|21-22 May, 2027|Berlin, Germany|Now - 1 Mar, 2027|Yes|Airfare up to EUR 2,500, 3 nights, EUR 1,000 honorarium for exclusive content|
 |[BSides Pristina](https://bsidesprishtina.org/)|22-23 May, 2026|Pristina, Kosovo|3 Feb - 17 Mar, 2026|Yes|bsides, limited travel|
 |[CONFidence](https://confidence-conference.org)|24-25 May, 2027|Krakow, Poland|Dec - 15 Mar, 2026|Yes*|travel expense limited|
-|:star:[TyphoonCon](https://typhooncon.com/):star:|27-28 May, 2027|Seoul, Korea|Now - 1 Mar, 2027|Yes|Security research focused. [CFP](https://typhooncon.com/call-for-papers-2027/)|
+|:star:[TyphoonCon](https://typhooncon.com/):star:|27-28 May, 2027|Seoul, Korea|Now - 1 Mar, 2027|Yes|Security research focused. Up to $1,500 airfare + 3 nights. [CFP](https://typhooncon.com/call-for-papers-2027/)|
 |[SecurityFest](https://securityfest.com/)|27-28 May, 2027|Gothenburg, Sweden|Sep-Mar|Yes||
 |[BSides Vilnius](https://bsidesvilnius.lt/)|3-4 Jun, 2026|Vilnius, Lithuania|Feb - 21 Mar, 2026|Yes|Limited Travel| 
 |[x33fcon](https://www.x33fcon.com)|17-18 Jun, 2027|Gydnia, Poland| Nov, 2025 - 2 Feb, 2026|Yes||
 |[Area41](https://area41.io/)|18-19 Jun, 2026|Zurich Switzerland|1 Mar - 12 Apr, 2026|Yes|Every other year (next 2028). Short CFP window|
 |[REcon](https://recon.cx)|18-20 Jun, 2027|Montreal, Canada|Nov, 2025 - 11 Apr, 2026 |Yes*|Prefer employer cover travel costs. Also, this is some advanced shit.|
-|:star:[TROOPERS](https://troopers.de):star:|21-25 Jun, 2027|Heidelberg, Germany|? - 31 Mar, 2027|Yes|Trainings 21-22, conference 23-25|
+|:star:[TROOPERS](https://troopers.de):star:|21-25 Jun, 2027|Heidelberg, Germany|? - 31 Mar, 2027|Yes|Trainings 21-22, conference 23-25. 1st speaker: up to $1,800 intl travel + 4 nights|
+|[BlueHat IL](https://www.microsoftrnd.co.il/bluehatil/conference/CFP)|23-24 Jun, 2026|Tel Aviv, Israel|? - 7 Jan, 2026|Yes|Microsoft. Main Hall: up to $2,000 airfare + 3 nights|
 |[leHACK](https://lehack.org/)|26-28 Jun, 2026|Paris, France|26 Jan - 12 Apr, 2026|Yes|may cover part or all|
-|[Black Hat USA](https://www.blackhat.com/)|31 Jul - 5 Aug, 2027|Las Vegas, NV|27 Jan - 20 Mar, 2026|Yes||
+|[Black Hat USA](https://www.blackhat.com/)|31 Jul - 5 Aug, 2027|Las Vegas, NV|27 Jan - 20 Mar, 2026|Yes|Briefings: up to $1,500 intl airfare, 3 nights, $1,000 honorarium|
 |[DEF CON](https://www.defcon.org/)|5-8 Aug, 2027|Las Vegas, NV| Feb - 1 May, 2026|$300 honorarium + 4 nights hotel||
 |[HITCON](https://hitcon.org)|21-22 Aug, 2026|Taiwan|Apr - 3 May, 2026|No*|$400 Speaker fee + Hotel, Lunch|
 |[SEC-T](https://www.sec-t.org/)|10-11 Sep, 2026|Stockholm, Sweden|Feb - 26 Jul, 2026|Yes||
+|[Off-By-One](https://offbyone.sg/)|14-15 Sep, 2026|Singapore|?-?|Yes|2025: flight up to SGD 2,500 + 3 nights|
 |[44CON](https://44con.com/)|17-18 Sep, 2026|London, England|Mar - 31 May, 2026|Yes||
 |[BruCON](https://www.brucon.org)|24-25 Sep, 2026|Brussels, Belgium | 1-30 Apr|Yes?|Short CfP! Previous years mentioned travel help|
 |[CanSecWest](https://www.secwest.net/)|30 Sep - 1 Oct 2026 |Vancouver, Canada| Apr - TBA |Yes||
+|[8.8](https://easychair.org/cfp/8dot8Tr3C3)|1 Oct, 2026|Santiago, Chile|? - Aug|Yes|Travel + lodging covered (per 2022-23 CFPs). Spanish-language con|
+|[Ekoparty](https://ekoparty.org/)|7-9 Oct, 2026|Buenos Aires, Argentina|?-?|Yes|2026: up to $2,000 flights + hotel|
 |[No Hat](https://www.nohat.it/)|10 Oct, 2026|Bergamo, Italy|1 Jun - 15 Jul, 2026|Yes||
 |[SINCON](https://www.infosec-city.com/)|15 - 16 Oct, 2026|Singapore|12 Dec, 2024 - 25 Feb, 2025|Yes|tentative dates|
+|[Hexacon](https://www.hexacon.fr/)|16-17 Oct, 2026|Paris, France|Spring - 1 Aug, 2026|Yes|Offensive focus. Hotel + travel up to EUR 2,000, max 2 speakers|
 |[hack.lu](https://hack.lu)|20-23 Oct, 2026|Luxembourg, Luxembourg|Mar - 31 May, 2026|Yes*|300 EUR for travel, room covered|    
 |[HackFest](https://hackfest.ca)|21-23 Oct, 2027|Quebec City, Canada|1 May - 31 Aug, 2025|Yes|English or French|
 |[Hacktivity](https://hacktivity.com/)|22 Oct, 2027|Budapest, Hungary|Feb -30 Apr, 2026|Yes|Limit travel 150 EUR+1 night*  of hotel|
@@ -81,6 +89,7 @@ Currently(ish) active CfP events :star: STARRED :star:.
 |[Code Blue](https://codeblue.jp/en/)|30 Nov - 1 Dec, 2027|Tokyo, Japan|25 Mar -31 Jul, 2026|Yes||
 |[MaTeCC](https://matecc.org)|Dec, 2027|Rabat, Morocco|TBD (2026 closed 20 Nov)|Yes|Cybersecurity & data protection conf. Pays travel. CFP via "Become a Speaker" on site; 2026 edition was 2-3 Dec|
 |[Black Hat Europe](https://www.blackhat.com/)|9-10 Dec, 2026|London, UK|3 Jun - 22 Jul, 2026|Yes||
+|[H2HC](https://www.h2hc.com.br/en/pages/submissions.html)|Dec (annual)|São Paulo, Brazil|? - ~mid Nov|Yes|Hackers 2 Hackers. Up to $1,200 travel for non-Brazil speakers + 2 nights|
 
 
 ### "Retired"
