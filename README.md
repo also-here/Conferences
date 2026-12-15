@@ -94,21 +94,23 @@ Currently(ish) active CfP events :star: STARRED :star:.
 |[Black Hat Europe](https://www.blackhat.com/)|9-10 Dec, 2026|London, UK|3 Jun - 22 Jul, 2026|Yes||
 |[H2HC](https://www.h2hc.com.br/en/pages/submissions.html)|Dec (annual)|São Paulo, Brazil|? - ~mid Nov|Yes|Hackers 2 Hackers. Up to $1,200 travel for non-Brazil speakers + 2 nights|
 
-
-### "Retired"
-|Name|Con Date|Location|CFP Window|Travel|Note|
-|------|------|------|------|------|------|
-|[ShmooCon](https://www.shmoocon.org)|10-12 Jan, 2025|Washington D.C.|24 Nov, 2024|No|The last one!|
-|[BSides Bern](https://bern.bsides.ch)|1 Oct, 2024|Bern, Switzerland|-14 Jul, 2024|Yes|No updates, might be done.|
-|[ShowMeCon](https://showmecon.com)|9-10 Jun, 2025|St. Louis, MO|1 Dec, 2024 - 31 Jan, 2025|Yes|Organizers confirmed it permanently ended|
-|[BsidesChicago](https://bsideschicago.org/)|2027|Chicago, IL| ?-?|No|Page is Parked|
-|[RuhrSec](https://www.ruhrsec.de)|20-21 Feb, 2025|Bochum, Germany|29 Aug -10 Nov, 2024|Yes|Organizer [Hackmanit GmbH](https://www.hackmanit.de/) in liquidation since 28 Feb, 2026. Confirmed dead|
-|[NDC {Security Manchester}](https://ndcsecurity.co.uk/)|1-4 Dec, 2025|Manchester, England|Jun - 3 Aug, 2025|Yes|Norwegian Developers Conference, .NET and Agile Dev Focus. Site now redirects to NDC Manchester, no editions since 2025|
-|[RomHack](https://romhack.io)|2 - 4 Oct, 2026|Rome, Italy|Mar - ? May, 2026|No|Cyber Saiyan board announced indefinite suspension of the conference|
-
 ## CFP Sites and Other Info
 
 - [Sessionize](https://sessionize.com/) - Event directory and paper submission
 - [CFP Time](https://www.cfptime.org/home) - often include Speaker Benefits info
 - [WikiCFP](http://wikicfp.com/cfp/) - More academic in general 
 - [InfoSecMap](https://infosecmap.com/) - Info on events and meetups. more p2p, less hacker
+
+## Submit to CFPs with Claude Code
+
+This repo includes a [Claude Code](https://claude.com/claude-code) skill that checks every conference listed here for an open CFP and submits your talks.
+
+1. Clone this repo and start `claude` in it.
+2. Run `/conference-cfp-submitter`.
+3. Answer its questions: your Sessionize feed, which talks to submit, how they rank, which are short (20-30 min), and any cons to skip.
+
+It asks you to confirm each submission before it goes out, and you do any sign-ins yourself.
+
+Submissions are logged to `cfp-submissions.csv` in the repo root, so you can run it again later without submitting the same talk twice. The log is gitignored and stays on your machine, so copy it over if you switch computers.
+
+The skill itself is in [`.claude/skills/conference-cfp-submitter/SKILL.md`](.claude/skills/conference-cfp-submitter/SKILL.md).
