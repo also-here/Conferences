@@ -47,7 +47,7 @@ Before touching any form, ask the speaker once, in a single message, for everyth
 3. Priority order: how the chosen talks rank, even if the answer was "all", and which conferences to prioritize.
 4. Which of the chosen talks are "short". Conferences often offer a long slot (45-60 minutes) and a short slot (20-30 minutes), so explain this when asking. A talk can be both if the speaker says it works at either length.
 5. Conferences to exclude. Show the conference names from the local `README.md` so the speaker can pick. Accept names, or rules such as "nothing outside the US" or "only cons that cover travel". "None" is a valid answer.
-6. Speaker bio, including any credentials, and contact details (email, phone, city, employer, handle).
+6. Contact details (email, phone, city, employer, handle). Take the bio from Sessionize, and ask for it only if it is missing there.
 7. Prior speaking history: whether to say they have presented before, and a link to a prior talk video, if any.
 8. Headshot link and a link to the talk deck or outline folder, if any.
 9. Presentation format: remote or in person, and whether slides will be provided.
@@ -74,7 +74,14 @@ Apply these rules using the lengths the speaker gave you. Do not assume any part
 - Where a form requires a time, choose the longest option that fits within the talk's length window.
 - Always submit the talk at the length the speaker stated. Do not submit a talk at a length outside its window.
 - Submit talks in the speaker's priority order.
-- Do not rewrite the speaker's outline. Build outlines only from material the speaker provides.
+- Do not rewrite the speaker's outline. Provide an outline only if the form asks for one, and build it only from material the speaker provides.
+
+## Description and bio rules
+
+- Use the talk description from Sessionize exactly as written. Do not add, remove, or reword anything.
+- Never volunteer information that is not in the Sessionize description or bio. This covers running time, technical requirements, speaking history, residence, and disclaimers or content notes such as "No live demos, no release of tools, no 0-day disclosure". Provide such a detail only when the form or call explicitly asks for it, and only in the field or answer that asks. Do not put it in the description, the bio, an outline, a general notes or comments field, or an email.
+- Use the speaker's full bio from Sessionize exactly as written.
+- Shorten a description or bio only when the full text does not fit the field's character limit. Then write a synopsis that is as long as the limit allows, using only what the original says. Check that it fits, and show it to the speaker when confirming the submission.
 
 ## Permission rules
 
@@ -92,8 +99,8 @@ Apply these rules using the lengths the speaker gave you. Do not assume any part
 - Google Forms with a length radio (for example 25 or 55 minutes): pick the option that matches the talk. Check it before submitting, because a wrong entry may not be deletable.
 - pretalx: check the track and its duration. Choose the track matching the talk's length.
 - RootedManager (cfp.rootedcon.com): choose the Duration dropdown. Set Language to match the talk. Tick any "Propose" checkbox explicitly, since it is not ticked by default.
-- Sessionize-based calls: open each session's edit page and check title, abstract, and length before submitting. Some forms have no duration field, so put the running time in the outline text.
-- Email-only calls: send one email per talk, with the length in the body. Include the bio, residence, speaking history, and the talk's content note.
+- Sessionize-based calls: open each session's edit page and check title, abstract, and length before submitting. If the form has no duration field, leave the running time out.
+- Email-only calls: send one email per talk, with the speaker's name, the talk title, and the description and full bio from Sessionize. Add anything else, including the talk length, only if the call explicitly asks for it.
 - Forum-style applications (multi-step, with an account): create the account only with permission. Check the presentation language, content classification, and slide-deck options before submitting. Some calls allow only one proposal per account, and the form locks after submission.
 - Speakers who must confirm participation after acceptance: remind them to confirm on the session page. Do not confirm on their behalf.
 
