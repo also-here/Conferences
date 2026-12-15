@@ -41,6 +41,7 @@ Currently(ish) active CfP events :star: STARRED :star:.
 |[Nullcon Goa](https://nullcon.net)|27-28 Feb, 2027|Goa, India|?-?|Yes|Travel reimbursement for New Research. Trainings 24-26 Feb|
 |[Black Hat Asia](https://www.blackhat.com/asia/)|28 Feb - 3 Mar, 2027|Singapore|4 Sep - 20 Oct, 2026|Yes||
 |:star:[RootedCon](https://cfp.rootedcon.com/):star:|4-6 Mar, 2027|Var. Spain/Portugal/Mexico/Panama|15 Oct - 28 Dec, 2026|Yes?|Multiple events. Dates are for Madrid|
+|:star:[INCYBER Forum Europe](https://europe.forum-incyber.com/en/call-for-contributions/):star:|9-11 Mar, 2027|Lille, France|5 Oct, 2026 - 31 Jan, 2027|Yes|Lille Grand Palais. Per [CFP regulations](https://wiin-io.s3.eu-west-3.amazonaws.com/64b500bb0008554d4adc1cbb%2Ffiles%2F458dc0d6c3%2Fincyber-forum-europe-2027-call-for-contributions-regulations.pdf): travel + 1 night hotel for speakers from outside Hauts-de-France. No fee. Mostly panels, 1 per speaker. CFP via [wiin.io](https://forum-in-cyber.wiin.io/en/applications/programme)|
 |[m0leCon](https://m0lecon.it/)|Spring, 2027|Turin, Italy|20 Nov, 2024 - 31 Jan, 2026|Yes||
 |[t2 infosec](https://t2.fi/)|Spring (annual)|Helsinki, Finland|~Jan|Yes|Travel + hotel for one speaker (per 2024 CFP). Small, ~100 seats|
 |[HITB SecConf](https://cfp.hackinthebox.org/)|TBD|Amsterdam, Netherlands / Phuket, Thailand|?-?|Yes|Hack In The Box. Up to $1,500 travel, 3 nights, $1,000 honorarium per slot (per GSEC CFP)|
