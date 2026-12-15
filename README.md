@@ -102,7 +102,7 @@ Currently(ish) active CfP events :star: STARRED :star:.
 |[BSides Bern](https://bern.bsides.ch)|1 Oct, 2024|Bern, Switzerland|-14 Jul, 2024|Yes|No updates, might be done.|
 |[ShowMeCon](https://showmecon.com)|9-10 Jun, 2025|St. Louis, MO|1 Dec, 2024 - 31 Jan, 2025|Yes|Organizers confirmed it permanently ended|
 |[BsidesChicago](https://bsideschicago.org/)|2027|Chicago, IL| ?-?|No|Page is Parked|
-|[RuhrSec](https://www.ruhrsec.de)|20-21 Feb, 2025|Bochum, Germany|29 Aug -10 Nov, 2024|Yes|Site Cert Issues? Might be dead|
+|[RuhrSec](https://www.ruhrsec.de)|20-21 Feb, 2025|Bochum, Germany|29 Aug -10 Nov, 2024|Yes|Organizer [Hackmanit GmbH](https://www.hackmanit.de/) in liquidation since 28 Feb, 2026. Confirmed dead|
 |[NDC {Security Manchester}](https://ndcsecurity.co.uk/)|1-4 Dec, 2025|Manchester, England|Jun - 3 Aug, 2025|Yes|Norwegian Developers Conference, .NET and Agile Dev Focus. Site now redirects to NDC Manchester, no editions since 2025|
 |[RomHack](https://romhack.io)|2 - 4 Oct, 2026|Rome, Italy|Mar - ? May, 2026|No|Cyber Saiyan board announced indefinite suspension of the conference|
 
