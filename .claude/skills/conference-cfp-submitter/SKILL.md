@@ -42,7 +42,7 @@ Never delete rows or recreate an existing log. If it cannot be read or written, 
 
 Before touching any form, ask the speaker once, in a single message, for everything you need. Do not ask again later unless something new comes up. Ask only for values you do not already have.
 
-1. Sessionize feed URL for their talks. Fetch the talk list from it, for example https://sessionize.com/api/speaker/json/<speaker-id>, and show the talks found.
+1. Their Sessionize JSON API URL, which looks like https://sessionize.com/api/speaker/json/<speaker-id>. Include these directions when asking: in Sessionize, in the "Speaker" section of the left-side menu, click "Embed on your Blog" and copy the "Simple JSON API" URL. Fetch the talk list from it and show the talks found.
 2. Which talks to submit from that list. Accept "all" as an answer. Confirm each chosen talk's title, abstract, and length window.
 3. Priority order: how the chosen talks rank, even if the answer was "all", and which conferences to prioritize.
 4. Which of the chosen talks are "short". Conferences often offer a long slot (45-60 minutes) and a short slot (20-30 minutes), so explain this when asking. A talk can be both if the speaker says it works at either length.
