@@ -90,7 +90,7 @@ Currently(ish) active CfP events :star: STARRED :star:.
 |[DeepSEC](https://deepsec.net)|19-20 Nov, 2026|Vienna, Austria|-31 Jul, 2026|Yes|Travel EUR 800|
 |[AVTOYKO](https://www.avtokyo.org/)|21 Nov, 2026|Tokyo, Japan|Jul - 26 Sep, 2026|Yes|100,000 JPY|
 |[Code Blue](https://codeblue.jp/en/)|30 Nov - 1 Dec, 2027|Tokyo, Japan|25 Mar -31 Jul, 2026|Yes||
-|[MaTeCC](https://matecc.org)|Dec, 2027|Rabat, Morocco|TBD (2026 closed 20 Nov)|Yes|Cybersecurity & data protection conf. Pays travel. CFP via "Become a Speaker" on site; 2026 edition was 2-3 Dec|
+|:star:[MaTeCC](https://matecc.org):star:|Dec, 2027|Rabat, Morocco|Open year-round|Yes|Cybersecurity & data protection conf. Pays travel. CFP via "Become a Speaker" on site. 2026 edition was 2-3 Dec, with a 20 Nov deadline|
 |[Black Hat Europe](https://www.blackhat.com/)|9-10 Dec, 2026|London, UK|3 Jun - 22 Jul, 2026|Yes||
 |[H2HC](https://www.h2hc.com.br/en/pages/submissions.html)|Dec (annual)|São Paulo, Brazil|? - ~mid Nov|Yes|Hackers 2 Hackers. Up to $1,200 travel for non-Brazil speakers + 2 nights|
 
