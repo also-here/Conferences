@@ -46,7 +46,7 @@ Before touching any form, ask the speaker once, in a single message, for everyth
 2. Which talks to submit from that list. Accept "all" as an answer. Confirm each chosen talk's title, abstract, and length window.
 3. Priority order: how the chosen talks rank, even if the answer was "all", and which conferences to prioritize.
 4. Which of the chosen talks are "short". Conferences often offer a long slot (45-60 minutes) and a short slot (20-30 minutes), so explain this when asking. A talk can be both if the speaker says it works at either length.
-5. Conferences to skip.
+5. Conferences to exclude. Show the conference names from the local `README.md` so the speaker can pick. Accept names, or rules such as "nothing outside the US" or "only cons that cover travel". "None" is a valid answer.
 6. Speaker bio, including any credentials, and contact details (email, phone, city, employer, handle).
 7. Prior speaking history: whether to say they have presented before, and a link to a prior talk video, if any.
 8. Headshot link and a link to the talk deck or outline folder, if any.
@@ -57,9 +57,11 @@ Before touching any form, ask the speaker once, in a single message, for everyth
 
 ## Step 2: Build the conference list
 
-Take every conference from the local `README.md` in the root of the repo that contains this skill. Always read the local file, never the copy on GitHub. Then remove anything on the skip list. Check the live CFP status of every remaining conference on its own site or CFP page. The list may be outdated, so do not rule a conference in or out based on its listed dates, stars, or section.
+Take every conference from the local `README.md` in the root of the repo that contains this skill. Always read the local file, never the copy on GitHub. Then remove every conference the speaker excluded, by name or by rule. If it is unclear whether a rule covers a conference, ask. Check the live CFP status of every remaining conference on its own site or CFP page. The list may be outdated, so do not rule a conference in or out based on its listed dates, stars, or section.
 
-Check each open CFP against the submission log, and drop any talk already submitted to that edition. Then submit to every conference whose CFP you find open, following the talk-selection and permission rules below. Work in the speaker's priority order. Keep a status table as you go.
+Check each open CFP against the submission log, and drop any talk already submitted to that edition. Show the speaker the remaining open CFPs and let them exclude more before you submit anything. Then submit to every open CFP that is left, following the talk-selection and permission rules below. Work in the speaker's priority order. Keep a status table as you go.
+
+The speaker can exclude a conference at any point in the run. Never submit to an excluded conference, and report it as skipped.
 
 ## Talk-selection rules
 

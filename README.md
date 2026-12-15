@@ -107,7 +107,7 @@ This repo includes a [Claude Code](https://claude.com/claude-code) skill that ch
 
 1. Clone this repo and start `claude` in it.
 2. Run `/conference-cfp-submitter`.
-3. Answer its questions: your Sessionize feed, which talks to submit, how they rank, which are short (20-30 min), and any cons to skip.
+3. Answer its questions: your Sessionize feed, which talks to submit, how they rank, which are short (20-30 min), and any cons to exclude, by name or by rule (e.g. "only cons that cover travel"). You can exclude more once it shows you which CFPs are open.
 
 It asks you to confirm each submission before it goes out, and you do any sign-ins yourself.
 
